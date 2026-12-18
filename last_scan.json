@@ -1,12 +1,9 @@
 {
-  "scan_time_utc": "2026-12-18 20:00:19",
+  "scan_time_utc": "2026-12-18 23:35:21",
   "active_timeframes": [
-    "4H",
-    "1H",
-    "15M",
     "5M"
   ],
-  "alerts_sent": 2,
-  "markets_checked": 44,
+  "alerts_sent": 1,
+  "markets_checked": 11,
   "heartbeat_enabled": true
 }
